@@ -10,18 +10,7 @@
 //////////////////////////////////////
 /            Requirements            /
 //////////////////////////////////////
-From Friend
-- mp3 player, where you insert a card and then it playes song
-- games
-- feed it
-- pet it
-- levels
-- ratter fursonas OCs 
-- Multiple OCs
-From Me
-- vibration
-- lights
-- buttons/controllers
+
 
 //////////////////////////////////////
 /                TODO                /
