@@ -1,0 +1,32 @@
+{
+    "env": {
+        "esp32Pkg": "${env:LOCALAPPDATA}/Arduino15/packages/esp32",
+        "esp32s3Libs": "${env:LOCALAPPDATA}/Arduino15/packages/esp32/tools/esp32-arduino-libs/idf-release_v5.4-2f7dcd86-v1/esp32s3"
+    },
+    "configurations": [
+        {
+            "name": "ESP32-S3 (Arduino)",
+            "compilerPath": "${esp32Pkg}/tools/esp-x32/2411/bin/xtensa-esp32s3-elf-g++.exe",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${esp32Pkg}/hardware/esp32/3.2.0/cores/esp32",
+                "${esp32Pkg}/hardware/esp32/3.2.0/variants/esp32s3",
+                "${esp32Pkg}/hardware/esp32/3.2.0/libraries/**",
+                "${esp32s3Libs}/qio_opi/include",
+                "${esp32s3Libs}/include/**",
+                "${env:USERPROFILE}/Documents/Arduino/libraries/**"
+            ],
+            "defines": [
+                "ARDUINO=10607",
+                "ARDUINO_ARCH_ESP32",
+                "ESP32",
+                "ARDUINO_ESP32S3_DEV",
+                "BOARD_HAS_PSRAM"
+            ],
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "gcc-x86"
+        }
+    ],
+    "version": 4
+}
