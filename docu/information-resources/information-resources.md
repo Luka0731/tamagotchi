@@ -6,4 +6,4 @@
 - [Arduino Programinglanguage Documentation](https://docs.arduino.cc/language-reference/)
 - [LovyanGFX Github](https://github.com/lovyan03/LovyanGFX)
 - [C++ Tutorial](https://www.w3schools.com/cpp/default.asp)
-- LovyanGFX: [Documentation](https://lovyangfx.readthedocs.io/en/latest/01_intro.html), [Tutorial](https://elecrow.com/wiki/lesson01-introducing-the-esp32-display-series-and-environment-configuration.html), [Github](https://github.com/lovyan03/LovyanGFX/), [English Github README](lovyangfx-english-readme.ino)
+- LovyanGFX: [Documentation](https://lovyangfx.readthedocs.io/en/latest/01_intro.html), [Tutorial](https://elecrow.com/wiki/lesson01-introducing-the-esp32-display-series-and-environment-configuration.html), [Github](https://github.com/lovyan03/LovyanGFX/)

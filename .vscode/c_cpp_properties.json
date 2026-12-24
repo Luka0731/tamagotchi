@@ -20,11 +20,20 @@
                 "ARDUINO=10607",
                 "ARDUINO_ARCH_ESP32",
                 "ESP32",
+                "ESP_PLATFORM",
+                "_GNU_SOURCE",
                 "ARDUINO_ESP32S3_DEV",
+                "ARDUINO_BOARD=\"ESP32S3_DEV\"",
+                "ARDUINO_VARIANT=\"esp32s3\"",
+                "F_CPU=240000000L",
+                "ARDUINO_USB_MODE=1",
+                "ARDUINO_USB_CDC_ON_BOOT=1",
+                "ARDUINO_RUNNING_CORE=1",
+                "ARDUINO_EVENT_RUNNING_CORE=1",
                 "BOARD_HAS_PSRAM"
             ],
             "cStandard": "gnu17",
-            "cppStandard": "gnu++17",
+            "cppStandard": "gnu++20",
             "intelliSenseMode": "gcc-x86"
         }
     ],
